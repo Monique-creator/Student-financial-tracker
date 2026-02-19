@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Finance Tracker</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+
+  <header>
+    <h1>Finance Tracker</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#records">Records</a>
+      <a href="#add">Add</a>
+      <a href="#settings">Settings</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="about">
+      <h2>About</h2>
+      <p>The Student Finance Tracker helps students record and manage expenses. 
+         It supports regex validation, sorting, search, and JSON import/export. 
+         Built with HTML, CSS, and JavaScript.</p>
+      <p>How it works: You add transactions with description, amount, category, and date. 
+         The app validates inputs with regex, displays them in a table, 
+         updates dashboard totals, and lets you sort, search, export, and import data.</p>
+      <p>Project repo: <a href="https://github.com/yourname">GitHub</a></p>
+    </section>
+
+    <section id="dashboard">
+      <h2>Dashboard</h2>
+      <div id="stats" aria-live="polite"></div>
+    </section>
+
+    <section id="records">
+      <h2>Records</h2>
+      <input id="search" placeholder="Regex search...">
+      <div>
+        <button id="sortDate">Sort by Date</button>
+        <button id="sortDesc">Sort by Description</button>
+        <button id="sortAmount">Sort by Amount</button>
+      </div>
+      <table id="table"></table>
+    </section>
+
+    <section id="add">
+      <h2>Add Transaction</h2>
+      <form id="form">
+        <label>Description <input id="description"></label>
+        <label>Amount <input id="amount"></label>
+        <label>Category <input id="category"></label>
+        <label>Date <input id="date"></label>
+        <button type="submit">Save</button>
+      </form>
+      <div id="error"></div>
+    </section>
+
+    <section id="settings">
+      <h2>Settings</h2>
+      <button id="export">Export JSON</button>
+      <input type="file" id="import">
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Student Project</p>
+  </footer>
+
+  <script type="module" src="scripts/ui.js"></script>
+</body>
+</html>
+
